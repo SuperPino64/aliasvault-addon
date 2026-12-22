@@ -32,9 +32,9 @@
     "certfile": "str?",
     "keyfile": "str?"
   },
-  "url": "https://github.com/SnyderNL/aliasvault-addon",
-  "documentation": "https://github.com/SnyderNL/aliasvault-addon/blob/main/README.md",
-  "issue_tracker": "https://github.com/SnyderNL/aliasvault-addon/issues",
+  "url": "https://github.com/SuperPino64/aliasvault-addon",
+  "documentation": "https://github.com/SuperPino64/aliasvault-addon/blob/main/README.md",
+  "issue_tracker": "https://github.com/SuperPino64/aliasvault-addon/issues",
   "environment": {
     "DATA_DIR": "/data"
   }
