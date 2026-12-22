@@ -1,6 +1,6 @@
 # AliasVault Home Assistant Add-on
 
-> ⚠️ **Unofficial community add-on**  
+> ⚠️ **Unofficial community App MOD**  
 > Dit project is geen officiële AliasVault distributie.  
 > Officiële projectlinks: [AliasVault GitHub](https://github.com/aliasvault/aliasvault) · [AliasVault docs](https://docs.aliasvault.com)
 
@@ -15,12 +15,12 @@ Home Assistant add-on om **AliasVault** te draaien als self-hosted password & al
 ## Quick links
 
 - 🚀 [Installatie](#installatie-home-assistant)
-- 📚 [Gebruikershandleiding](https://github.com/SnyderNL/aliasvault-addon/blob/main/aliasvault/DOCS.md)
-- 🐞 [Issues melden](https://github.com/SnyderNL/aliasvault-addon/issues)
-- 🏷️ [Releases](https://github.com/SnyderNL/aliasvault-addon/releases)
+- 📚 [Gebruikershandleiding](https://github.com/SuperPino64/aliasvault-addon//blob/main/aliasvault/DOCS.md)
+- 🐞 [Issues melden](https://github.com/SuperPino64/aliasvault-addon//issues)
+- 🏷️ [Releases](https://github.com/SuperPino64/aliasvault-addon//releases)
 - 🔗 [Officieel AliasVault project](https://github.com/aliasvault/aliasvault)
 
-## Wat doet deze add-on?
+## Wat doet deze App?
 
 - Draait AliasVault binnen Home Assistant
 - Toegang via de add-on webinterface
